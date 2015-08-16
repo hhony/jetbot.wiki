@@ -28,7 +28,7 @@ For stereo vision, the bottleneck is generally not the camera speed - but the li
 * You need to work on getting the performance speed high enough to navigate or modify your navigation algorithm appropriately to accomodate this.
 
 ### Software Requirements ###
-This was built using ROS Indigo. Install ROS Indigo, and start with:
+The [stereo_cyclops](https://github.com/hhony/jetbot/tree/master/stereo_cyclops) project was built using ROS Indigo. Install ROS Indigo, and start with:
 
      roslaunch app robot.launch
 
