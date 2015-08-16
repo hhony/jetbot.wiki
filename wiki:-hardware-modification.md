@@ -40,12 +40,14 @@ Cross referencing the documentation of the chip is also recommended before final
 2. wire wrap gauge wiring
 3. oscilloscope much greater than 60MHz (that's way too slow). 
 4. flux, 1/32" soldering tip (at greatest), and I suggest 0.015 solder
-5. if you don't have a steady hand, ask for help on this one
+5. xacto blade (with handle is better), this is a very small PCB via
+6. if you don't have a steady hand, ask for help on this one
 
 #### Steps to success
 Above all, you should have a clean workspace before you intend to open the camera. As a warning, I would at least have a project box available, if you do not intend to complete this project in an afternoon. Planning will be key, because you will not want to leave exposed camera sensors for any length of time to collect dust and dirt.
 
 After you're ready to start:
+
 1. Follow the steps in the [Eyewriter instructable about opening the case](http://www.instructables.com/id/The-EyeWriter-20/step8/Hacking-the-PS-Eye-camera-preparing/).
 2. After you gain access, do not completely remove the PCB until you are read to solder and transfer to your 3D printed case.
 3. Connect VSYNC of one camera to FSIN of the other camera
