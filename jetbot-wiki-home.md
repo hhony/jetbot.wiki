@@ -27,3 +27,19 @@ For stereo vision, the bottleneck is generally not the camera speed - but the li
 * It has a rolling shutter... a global shutter would be the absolute best way to go, for sure. You get more noise with this camera because the image is written to the buffer in scans vs. a full dump.
 * You need to work on getting the performance speed high enough to navigate or modify your navigation algorithm appropriately to accomodate this.
 
+### Software Requirements ###
+This was built using ROS Indigo. Install ROS Indigo, and start with:
+
+     roslaunch app robot.launch
+
+__Note: This will build on either armv7 or x64.__ There are compiler flags included in the submodules and cmake to include the appropriate compiler flags as well as source headers necessary for either. We primarily developed on x64 and tested on ARM, and so keeping the trees in sync was a bit time consuming.
+
+__To build this on the Jetson,__ with an ARM processor, you will have to build ROS from source. This requires python tools and a separate workspace that acts like `/opt/ros/indigo/share`. DO NOT USE `apt-get install ros-indigo-*` if you are going this route - it will not work. You will then have to remove one additional file after the above is working:
+
+     rm jetbot/bsp/ros/CATKIN_IGNORE
+
+Removing this file will allow you to build on the ARM processor and link the forked version of `stereo_image_proc` into the `catkin_make` command. Again you will not be using the standard apt-get package route, so do not install them in parallel.
+
+### Hardware Requirements ###
+1. two PS3eye cameras with hardware modification
+2. one Razor 9DOF IMU
