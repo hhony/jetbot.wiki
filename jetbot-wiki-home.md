@@ -27,6 +27,7 @@ For stereo vision, the bottleneck is generally not the camera speed - but the li
 * It has a rolling shutter... a global shutter would be the absolute best way to go, for sure. You get more noise with this camera because the image is written to the buffer in scans vs. a full dump.
 * You need to work on getting the performance speed high enough to navigate or modify your navigation algorithm appropriately to accomodate this.
 
+--
 ### Software Requirements ###
 The [stereo_cyclops](https://github.com/hhony/jetbot/tree/master/stereo_cyclops) project was built using ROS Indigo. Install ROS Indigo, and start with:
 
@@ -40,6 +41,7 @@ __To build this on the Jetson,__ with an ARM processor, you will have to build R
 
 Removing this file will allow you to build on the ARM processor and link the forked version of `stereo_image_proc` into the `catkin_make` command. Again you will not be using the standard apt-get package route, so do not install them in parallel.
 
+--
 ### Hardware Requirements ###
 1. two PS3eye cameras with hardware modification
 2. one Razor 9DOF IMU
