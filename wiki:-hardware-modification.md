@@ -1,4 +1,3 @@
---
 ### Hardware Modification ###
 --
 Continuing to update details...
@@ -53,5 +52,5 @@ After you're ready to start:
 3. Connect VSYNC of one camera to FSIN of the other camera
 4. Tie the grounds of the two cameras to the mount (or robot body ground). Leaving it floating can and will cause issues with keep frames in sync.
 
-Done.
+And whoo hoo! Done.
 
