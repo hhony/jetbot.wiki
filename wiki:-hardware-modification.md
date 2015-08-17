@@ -50,7 +50,7 @@ After you're ready to start:
 1. Follow the steps in the [Eyewriter instructable about opening the case](http://www.instructables.com/id/The-EyeWriter-20/step8/Hacking-the-PS-Eye-camera-preparing/).
 2. After you gain access, do not completely remove the PCB until you are read to solder and transfer to your 3D printed case.
 3. Connect VSYNC of one camera to FSIN of the other camera
-4. Tie the grounds of the two cameras to the mount (or robot body ground). Leaving it floating can and will cause issues with keep frames in sync.
+4. Tie the grounds of the two cameras to the mount (or robot body ground). Leaving it floating can and will cause issues with keeping frames in sync (from my experience).
 
 And whoo hoo! Done.
 
